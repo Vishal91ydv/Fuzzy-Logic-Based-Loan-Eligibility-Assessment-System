@@ -1,0 +1,15 @@
+FUZZY LOAN ELIGIBILITY EVALUATION
+=============================================
+Total Applicants: 4269
+Definitive Predictions: 2149
+Needs Further Review: 2120
+Coverage: 50.34%
+
+Accuracy: 93.81%
+Precision: 98.95%
+Recall: 91.06%
+F1 Score: 94.84%
+
+Confusion Matrix:
+[[ 794   13]
+ [ 120 1222]]
