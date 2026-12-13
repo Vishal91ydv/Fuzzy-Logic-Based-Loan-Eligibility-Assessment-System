@@ -1,3 +1,65 @@
 title: Explainable Fuzzy Logic-Based Loan Eligibility Assessment System Using Mamdani Fuzzy Inference
 
 
+1. Requirements
+Recommended: Python 3.12 install hona chahiye.
+
+GitHub repository download/clone karne ke baad project folder open karo.
+git clone YOUR_GITHUB_REPOSITORY_URL
+
+
+cd Fuzzy_Loan_Eligibility
+
+
+2. Virtual Environment banao
+python -m venv venv
+
+
+Activate karo:
+venv\Scripts\activate
+
+
+3. Required libraries install karo
+Ye single command run kar sakte ho:
+pip install pandas numpy scikit-fuzzy scikit-learn streamlit matplotlib seaborn reportlab
+
+
+4. Project run karne ke commands
+Commands ko isi order mein run karna:
+
+Step 1 – Data Preprocessing
+python data_preprocessing.py
+
+
+Step 2 – Membership Functions
+python membership_functions.py
+
+
+Step 3 – Evaluation
+python evaluation.py
+
+
+Step 4 – Start Streamlit Application
+python -m streamlit run streamlit_app.py
+
+
+Browser mein application open ho jayegi, generally:
+http://localhost:8501
+
+
+5. requirements.txt (GitHub ke liye)
+Project ke main folder mein requirements.txt file create karo aur ye content add karo:
+
+pandas
+numpy
+scikit-fuzzy
+scikit-learn
+streamlit
+matplotlib
+seaborn
+reportlab
+
+
+
+Ab kisi bhi system par dependencies install karne ke liye sirf:
+pip install -r requirements.txt

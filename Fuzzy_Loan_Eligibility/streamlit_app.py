@@ -549,7 +549,7 @@ if "whatif_result" not in st.session_state:
 # 4. SIDEBAR NAVIGATION
 # --------------------------------------------------
 
-st.sidebar.title("🏦 Fuzzy Loan System")
+st.sidebar.title("🏦 FLEX-Loan")
 st.sidebar.caption("Explainable Loan Eligibility Assessment")
 
 page = st.sidebar.radio(
